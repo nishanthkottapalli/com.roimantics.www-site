@@ -1,6 +1,6 @@
-# ROImantics website — v0.1.1
+# ROImantics website — v0.1.2
 
-Static, responsive website for ROImantics. No build step, framework, external fonts or analytics. Optional Ionicons 8.1.0 web components load from a version-pinned CDN; text labels and core functionality work without them.
+Static, responsive website for ROImantics. No build step, framework, external fonts or analytics. Ionicons outline SVG artwork is hosted locally from the v8.1.0 upstream source tag; there is no CDN or icon runtime dependency.
 
 ## Local preview
 
@@ -29,6 +29,6 @@ The site uses the agreed ROImantics business positioning. Public product names, 
 
 ## Icons
 
-Ionicons v8.1.0 (MIT) outline variants: https://ionic.io/ionicons/usage#accessibility-outline
+Ionicons v8.1.0 source tag (MIT) outline SVGs: https://ionic.io/ionicons/usage#accessibility-outline
 
-Decorative icons use `aria-hidden="true"`; the theme button retains its dynamic accessible label and visible text. Icon size and stroke width are controlled in CSS. The Heritage wordmark and sketched heart are separate brand artwork, not Ionicons. The CDN is an optional presentation dependency, not an application framework.
+Decorative icon spans use `aria-hidden="true"`; the theme button retains its dynamic accessible label and visible text. Original Ionicons SVG artwork is served from `assets/icons/` and CSS masks inherit semantic colours. The Heritage wordmark and sketched heart are separate brand artwork, not Ionicons. The upstream MIT licence is included in `assets/licenses/ionicons.txt`.
