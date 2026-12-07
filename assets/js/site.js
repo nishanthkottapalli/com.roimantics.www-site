@@ -2,6 +2,7 @@
   'use strict';
   const root = document.documentElement;
   const toggle = document.querySelector('.theme-toggle');
+  const label = toggle.querySelector('.theme-label');
   const system = window.matchMedia('(prefers-color-scheme: dark)');
   const key = 'roimantics.theme';
   let preference;
@@ -12,6 +13,7 @@
     const next = current() === 'dark' ? 'light' : 'dark';
     toggle.setAttribute('aria-label', 'Switch to ' + next + ' theme');
     toggle.title = 'Switch to ' + next + ' theme';
+    label.textContent = next === 'dark' ? 'Dark' : 'Light';
   };
   toggle.addEventListener('click', () => {
     const next = current() === 'dark' ? 'light' : 'dark';
