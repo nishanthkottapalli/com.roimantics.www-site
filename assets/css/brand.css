@@ -1,0 +1,10 @@
+:root {
+  --roi-light-bg: #F7F1E3;
+  --roi-light-ink: #011519;
+  --roi-light-heart: #B71540;
+  --roi-dark-bg: #011519;
+  --roi-dark-ink: #F7F1E3;
+  --roi-dark-heart: #FF3365;
+  --roi-link-light: #B71540;
+  --roi-link-dark: #FF3365;
+}
